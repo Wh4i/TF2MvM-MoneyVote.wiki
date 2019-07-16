@@ -1,5 +1,5 @@
 # Content
-[* **Commands List**](https://github.com/Wh4i/TF2MvM-MoneyVote/wiki/Commands/commands-list)
+* [**Commands List**](https://github.com/Wh4i/TF2MvM-MoneyVote/wiki/Commands/commands-list)
 * [**Commands Description**](https://github.com/Wh4i/TF2MvM-MoneyVote/wiki/Commands/commands-description)
 
 # [**``Commands List``**](https://github.com/Wh4i/TF2MvM-MoneyVote/wiki/Commands/commands-description)
