@@ -5,3 +5,6 @@
 ## v1.0
 * ## v1.0.0 (22 Jun 2019)
   * Initial release
+* ## v1.0.3 (19 Jul 2019)
+  * Fixed IsValidClient ignoring if the player died
+  * Added message when vote is not available
